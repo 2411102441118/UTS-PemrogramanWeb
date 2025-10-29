@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data</title>
+    <link rel="stylesheet" href="UTS.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Bagian Kiri -->
+        <div class="input-section">
+            <h2>Input Data</h2>
+            <form>
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Masukkan nama">
+
+                <label for="nim">NIM</label>
+                <input type="text" id="nim" placeholder="0123456789">
+
+                <label for="semester">Semester</label>
+                <input type="text" id="semester" placeholder="1.0">
+
+                <label for="program studi">Program Studi</label>
+                <select id="program_studi">
+                    <option value="">-- Pilih --</option>
+                    <option value="ti">Teknik Informatika (TI)</option>
+                    <option value="tm">Teknik Mesin (TM)</option>
+                    <option value="ts">Teknik Sipil (TS)</option>
+                    <option value="tg">Teknik Geologi (TG)</option>
+                    <option value="si">Sistem Informasi (SI)</option>
+                </select>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Masukkan Email">
+
+                <button type="submit">Kirim Data</button>
+            </form>
+        </div>
+
+        <!-- Bagian Kanan -->
+        <div class="output-section">
+            <h2>Informasi Pengguna</h2>
+            <ul>
+                <li>Apa yang terjadi saat Anda klik "Kirim Data?"</li>
+            </ul>
+            <ul>
+                <li>Input setiap field sesuai data Anda.</li>
+                <li>Data disimpan setelah klik tombol "Simpan Data".</li>
+                <li>Nama ditampilkan di tabel mahasiswa.</li>
+            </ul>
+
+            <html>
+</head>
+<body>
+    <tittle>Table Mahasiswa</tittle>
+    <table border="1" align="center">
+        <tr>
+            <th rowspan="2">NO</th>
+            <th rowspan="2">NAMA</th>
+            <th colspan="2">INFO</th>
+        </tr>
+        <tr>
+            <th>Prodi</th>
+            <th>Semester</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Budi Santoso</td>
+            <td>Teknik Informatika (TI)</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Siti Nurhaliza</td>
+            <td>Sistem Informasi (SI)</td>
+            <td>4</td>
+        </tr>
+    </table>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
